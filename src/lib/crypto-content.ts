@@ -1197,6 +1197,73 @@ export const cryptoContent: Record<string, CryptoContent> = {
         content: 'Ce site vous permet de suivre le cours du TAO en temps réel et de le comparer avec les autres cryptos. Pour le reste, DYOR.'
       }
     ]
+  },
+  dogecoin: {
+    slug: 'dogecoin',
+    title: 'Dogecoin (DOGE) : la blague devenue une vraie crypto',
+    sections: [
+      {
+        type: 'heading',
+        content: 'C\'est quoi Dogecoin exactement ?'
+      },
+      {
+        type: 'paragraph',
+        content: 'Dogecoin, c\'est la crypto lancée en décembre 2013 par Billy Markus et Jackson Palmer pour se moquer de la folie spéculative autour des cryptos. Le projet reprend le code de Litecoin, colle la tête d\'un chien sur le logo, et devait s\'arrêter là. Sauf que la communauté a adoré, et que la blague pèse aujourd\'hui des milliards de dollars.'
+      },
+      {
+        type: 'heading',
+        content: 'Le chien derrière le logo : Kabosu, une vraie Shiba Inu'
+      },
+      {
+        type: 'paragraph',
+        content: 'Le chien de Dogecoin a existé. Elle s\'appelait Kabosu, une Shiba Inu japonaise adoptée en 2008 par Atsuko Sato, une institutrice. En 2010, Atsuko publie sur son blog une photo de Kabosu, assise sur un canapé, qui lance un regard en coin à l\'objectif. Trois ans plus tard, la photo devient le mème "Doge" et ses phrases en anglais approximatif ("such wow, very coin"). Dogecoin en fait son logo dans la foulée. Kabosu s\'est éteinte en mai 2024, à 18 ans.'
+      },
+      {
+        type: 'paragraph',
+        content: 'Le mème a beaucoup fait pour la notoriété de la race hors du Japon. Mais une Shiba Inu n\'a rien d\'une peluche : c\'est un chien indépendant, têtu, avec un fort instinct de chasse et un rappel réputé peu fiable. Beaucoup l\'adoptent pour la bouille du mème et découvrent ensuite qu\'il faut une vraie méthode d\'éducation. Si c\'est votre cas, <a href="https://pawcraftplan.com/" target="_blank" rel="noopener">PawCraft propose des plans de dressage sur 30 jours adaptés à la race du chien, Shiba Inu compris</a> (le site est en anglais).'
+      },
+      {
+        type: 'heading',
+        content: 'Comment fonctionne DOGE ?'
+      },
+      {
+        type: 'list',
+        content: [
+          '<strong>Proof of Work</strong> : comme Bitcoin, le réseau est sécurisé par des mineurs, et il est miné en même temps que Litecoin (merged mining) depuis 2014',
+          '<strong>Des blocs rapides</strong> : un bloc par minute, contre dix pour Bitcoin, avec des frais de quelques centimes',
+          '<strong>Pas de plafond</strong> : 10 000 DOGE sont créés à chaque bloc, soit environ 5,2 milliards par an, sans limite dans le temps'
+        ]
+      },
+      {
+        type: 'paragraph',
+        content: 'Cette inflation est voulue : Dogecoin a été pensée comme une monnaie qu\'on dépense, pas comme une réserve de valeur qu\'on garde au chaud.'
+      },
+      {
+        type: 'heading',
+        content: 'Les risques à connaître'
+      },
+      {
+        type: 'list',
+        content: [
+          'Un prix très sensible aux réseaux sociaux, et en particulier aux messages d\'Elon Musk',
+          'Une émission sans fin, qui dilue la valeur de chaque DOGE si la demande ne suit pas',
+          'Peu de développement technique comparé aux grandes blockchains',
+          'Une forte volatilité, même pour une crypto'
+        ]
+      },
+      {
+        type: 'heading',
+        content: 'Conclusion'
+      },
+      {
+        type: 'paragraph',
+        content: 'Dogecoin est la preuve qu\'une communauté peut porter une crypto plus loin que n\'importe quelle technologie. Ça reste l\'un des actifs les plus spéculatifs du marché.'
+      },
+      {
+        type: 'paragraph',
+        content: 'Ce site vous permet de suivre le cours du DOGE en temps réel et de le comparer avec les autres cryptos. Pour le reste, DYOR.'
+      }
+    ]
   }
 }
 
